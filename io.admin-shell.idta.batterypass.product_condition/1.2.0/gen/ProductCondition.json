@@ -1,0 +1,69 @@
+{
+  "numberOfFullCycles" : {
+    "numberOfFullCyclesValue" : -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "roundTripEfficiencyat50PerCentCycleLife" : 5.844715E37,
+  "stateOfCharge" : {
+    "stateOfChargeValue" : -1.200454E37,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "currentSelfDischargingRate" : {
+    "currentSelfDischargingRateEntity" : 9.174515E37,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "remainingEnergy" : {
+    "remainingEnergyalue" : 7.453966E36,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "evolutionOfSelfDischarge" : {
+    "evolutionOfSelfDischargeEntityValue" : 2.9930448E38
+  },
+  "negativeEvents" : [ {
+    "negativeEvent" : "eOMtThyhVNLWUZNRcBaQKxI",
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  } ],
+  "temperatureInformation" : {
+    "timeExtremeHighTemp" : -1.7976931348623157E308,
+    "timeExtremeLowTempCharging" : -1.7976931348623157E308,
+    "timeExtremeHighTempCharging" : -1.7976931348623157E308,
+    "timeExtremeLowTemp" : -1.7976931348623157E308,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "stateOfCertifiedEnergy" : {
+    "stateOfCertifiedEnergyValue" : -4.7708217E36,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "energyThroughput" : -1.7976931348623157E308,
+  "internalResistanceIncrease" : [ {
+    "internalResistanceIncreaseValue" : -1.9563985E37,
+    "batteryComponent" : "pack",
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  } ],
+  "remainingPowerCapability" : [ {
+    "remainingPowerCapabilityValue" : {
+      "atSoC" : -1.2010892E37,
+      "powerCapabilityAt" : -2.4350288E38,
+      "rPCLastUpdated" : "2025-06-05T13:52:04.726+02:00"
+    },
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  } ],
+  "roundTripEfficiencyFade" : -2.5954352E37,
+  "powerFade" : -2.5174596E38,
+  "remainingRoundTripEnergyEfficiency" : {
+    "remainingRoundTripEnergyEfficiencyValue" : 1.0910132E38,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "capacityThroughput" : {
+    "capacityThroughputValue" : 3.1045351E38,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "remainingCapacity" : {
+    "remainingCapacityValue" : 3.3917844E38,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  },
+  "capacityFade" : {
+    "capacityFadeValue" : 9.183761E37,
+    "lastUpdate" : "2025-06-05T13:52:04.726+02:00"
+  }
+}
